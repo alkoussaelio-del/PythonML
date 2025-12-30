@@ -1,0 +1,87 @@
+sentence,label
+An algorithm is a finite sequence of well defined instructions to solve a problem,computer_science
+Data structures like stacks queues and trees organize data efficiently,computer_science
+Recursion solves problems by reducing them into smaller instances,computer_science
+Time complexity analyzes how runtime grows with input size,computer_science
+Space complexity measures memory usage of an algorithm,computer_science
+Operating systems manage processes threads memory and hardware,computer_science
+A compiler converts high level code into machine instructions,computer_science
+An interpreter executes code line by line,computer_science
+Databases store structured data using tables and relations,computer_science
+SQL is used to query and manipulate relational databases,computer_science
+Object oriented programming uses classes objects and inheritance,computer_science
+Encapsulation hides internal implementation details,computer_science
+Polymorphism allows different implementations of the same interface,computer_science
+Computer networks enable communication between devices,computer_science
+TCP ensures reliable data transmission over networks,computer_science
+Algorithms can be classified as greedy dynamic or divide and conquer,computer_science
+Graphs model relationships using vertices and edges,computer_science
+Hash tables provide fast lookup using hash functions,computer_science
+Memory allocation manages storage during program execution,computer_science
+Machine learning algorithms learn patterns from data,computer_science
+Cells are the basic units of structure and function in living organisms,biology
+DNA stores genetic information using nucleotide sequences,biology
+RNA plays a role in protein synthesis,biology
+Proteins are made of amino acids and perform cellular functions,biology
+Enzymes catalyze biochemical reactions,biology
+Photosynthesis converts sunlight into chemical energy,biology
+Cellular respiration releases energy from glucose,biology
+Mitosis produces identical daughter cells,biology
+Meiosis generates genetic variation in gametes,biology
+The circulatory system transports oxygen and nutrients,biology
+The nervous system transmits electrical signals,biology
+Evolution explains adaptation through natural selection,biology
+Mutations introduce genetic variation,biology
+Homeostasis maintains stable internal conditions,biology
+The immune system defends against pathogens,biology
+Chloroplasts are responsible for photosynthesis,biology
+Mitochondria generate ATP energy,biology
+Ecology studies interactions between organisms and environment,biology
+Populations evolve over generations,biology
+Hormones regulate physiological processes,biology
+Newton laws describe motion and forces,physics
+Velocity measures the rate of change of position,physics
+Acceleration describes changes in velocity,physics
+Force causes objects to accelerate,physics
+Energy exists in kinetic and potential forms,physics
+Work is the product of force and displacement,physics
+Momentum is conserved in isolated systems,physics
+Gravity attracts objects with mass,physics
+Electric charges create electric fields,physics
+Magnetic fields influence moving charges,physics
+Waves transfer energy through oscillations,physics
+Sound waves propagate through matter,physics
+Light exhibits wave particle duality,physics
+Thermodynamics studies heat and energy transfer,physics
+Entropy measures disorder in a system,physics
+Pressure is force applied over an area,physics
+Density is mass per unit volume,physics
+Quantum mechanics governs atomic behavior,physics
+Relativity describes spacetime and gravity,physics
+Nuclear reactions release large amounts of energy,physics
+The mitochondria is the powerhouse of the cell,biology
+computers contain ram and rom,computer_science
+the pc is made up of many microprocessors,computer_science
+A stack follows the last in first out principle and is used in function calls,computer_science
+Binary search reduces time complexity by dividing the search space,computer_science
+Pointers store memory addresses in low level programming languages,computer_science
+Deadlocks occur when processes wait indefinitely for resources,computer_science
+Ribosomes synthesize proteins using messenger RNA templates,biology
+Osmosis is the movement of water across a semipermeable membrane,biology
+ATP serves as the primary energy currency of the cell,biology
+Natural selection favors traits that improve survival and reproduction,biology
+Friction opposes motion between surfaces in contact,physics
+Angular momentum is conserved in the absence of external torque,physics
+Electromagnetic waves propagate at the speed of light,physics
+Temperature reflects the average kinetic energy of particles,physics
+the nucleus is an organelle in the cell,biology
+the endoplasmic reticulum can be rough this means that it has ribosomes on it,biology
+dynamics and kinematics are fields that study motion,physics
+"the gravity on earth is 9,81",physics
+the keyboard and mouse are hardware responsible for allowing the user to interact with the software,computer_science
+turtles are sea creatures,biology
+the study of the cosmos is called cosmology,physics
+the cell membrane is made up from lipids,biology
+the sex of an organism is defined by their chromosomes,biology
+the rom is part of the cpu,computer_science
+artificial intelligence is made up of fields such as machine learning and deep learning,computer_science
